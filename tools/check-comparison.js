@@ -19,6 +19,7 @@ function walk(folder) {
         /\bclass="[^"]*\bhome-wordmark\b/.test(attributes) || /^(?:Главная|Home)$/.test(content.trim()));
       assert(homeLinks.length >= 2, `Missing logo or Home link in ${file}`);
       for (const [, attributes] of homeLinks) {
+        assert(/\bdata-primary-home\b/.test(attributes), `Missing protection from Quarto URL shortening in ${file}`);
         const href = attributes.match(/\bhref="([^"]*)"/)?.[1].replaceAll('&amp;', '&');
         assert.equal(href, primaryUrl, `Home link must use the permanent URL in ${file}`);
       }

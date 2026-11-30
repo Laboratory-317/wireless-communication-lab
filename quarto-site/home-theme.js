@@ -1,5 +1,10 @@
 // Apply the saved preference before paint; tolerate disabled browser storage.
 (() => {
+  const primaryHome = 'https://laboratory-317.github.io/wireless-communication-lab/themes-preview/journal/index.html?lang=ru';
+  // Quarto strips index.html during DOMContentLoaded; restore the exact public URL afterwards.
+  window.addEventListener('load', () => {
+    document.querySelectorAll('a[data-primary-home]').forEach(a => { a.href = primaryHome; });
+  });
   const media = window.matchMedia('(prefers-color-scheme: dark)');
   let preference = 'system';
   try { preference = localStorage.getItem('lab-theme') || 'system'; } catch {}
@@ -38,11 +43,11 @@
     if (header && skip) header.before(skip);
     if (content && footer) content.after(footer);
     const lang = document.documentElement.lang.startsWith('en') ? 'en' : 'ru';
-    const primaryHome = 'https://laboratory-317.github.io/wireless-communication-lab/themes-preview/journal/index.html?lang=ru';
     const section = page.startsWith('research') ? 'research' : page;
     document.querySelectorAll('.home-languages a').forEach(a => {
       const target = a.getAttribute('lang');
       a.href = target === 'ru' && page === 'index' ? primaryHome : `../${target}/${page}.html${location.search}`;
+      if (target === 'ru' && page === 'index') a.setAttribute('data-primary-home', '');
       if (target === lang) a.setAttribute('aria-current', 'page');
       else a.removeAttribute('aria-current');
     });
