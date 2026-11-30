@@ -3,6 +3,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const root = path.resolve(__dirname, '..', '_site');
 const modern = path.join(root, 'themes-preview', 'modern');
+const primaryUrl = 'https://laboratory-317.github.io/wireless-communication-lab/themes-preview/journal/index.html?lang=ru';
 assert.deepEqual(fs.readdirSync(path.join(root, 'themes-preview')).sort(), ['journal', 'modern']);
 let pages = 0, links = 0;
 function walk(folder) {
@@ -13,6 +14,15 @@ function walk(folder) {
     if (!item.name.endsWith('.html')) continue;
     const html = fs.readFileSync(file, 'utf8');
     pages++;
+    if (html.includes('site-header')) {
+      const homeLinks = [...html.matchAll(/<a\b([^>]*)>([\s\S]*?)<\/a>/g)].filter(([, attributes, content]) =>
+        /\bclass="[^"]*\bhome-wordmark\b/.test(attributes) || /^(?:Главная|Home)$/.test(content.trim()));
+      assert(homeLinks.length >= 2, `Missing logo or Home link in ${file}`);
+      for (const [, attributes] of homeLinks) {
+        const href = attributes.match(/\bhref="([^"]*)"/)?.[1].replaceAll('&amp;', '&');
+        assert.equal(href, primaryUrl, `Home link must use the permanent URL in ${file}`);
+      }
+    }
     assert(!/design-compare|data-(?:classic|modern|scientific)-design|href="[^"\n]*\bcv(?:[.-]|\/)/i.test(html), `Removed interface in ${file}`);
     const base = html.match(/<base href="([^"]+)"/)?.[1];
     const baseFolder = base ? path.resolve(path.dirname(file), base) : path.dirname(file);
