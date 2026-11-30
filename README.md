@@ -2,7 +2,7 @@
 
 Сайт лаборатории 317 ТУСУР. Статические страницы на русском и английском, новое оформление Modern. Серверная часть и база данных не нужны.
 
-- [Опубликованный сайт](https://laboratory-317.github.io/wireless-communication-lab/themes-preview/modern/ru/).
+- [Опубликованный сайт](https://laboratory-317.github.io/wireless-communication-lab/themes-preview/journal/index.html?lang=ru). Это постоянный основной адрес; при изменении оформления и сборки он сохраняется без перенаправления.
 - [Проверки и публикация на GitHub](https://github.com/Laboratory-317/wireless-communication-lab/actions).
 
 ## Быстрый запуск

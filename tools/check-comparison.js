@@ -3,7 +3,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const root = path.resolve(__dirname, '..', '_site');
 const modern = path.join(root, 'themes-preview', 'modern');
-assert.deepEqual(fs.readdirSync(path.join(root, 'themes-preview')), ['modern']);
+assert.deepEqual(fs.readdirSync(path.join(root, 'themes-preview')).sort(), ['journal', 'modern']);
 let pages = 0, links = 0;
 function walk(folder) {
   for (const item of fs.readdirSync(folder, {withFileTypes: true})) {
@@ -14,11 +14,13 @@ function walk(folder) {
     const html = fs.readFileSync(file, 'utf8');
     pages++;
     assert(!/design-compare|data-(?:classic|modern|scientific)-design|href="[^"\n]*\bcv(?:[.-]|\/)/i.test(html), `Removed interface in ${file}`);
+    const base = html.match(/<base href="([^"]+)"/)?.[1];
+    const baseFolder = base ? path.resolve(path.dirname(file), base) : path.dirname(file);
     for (const [,ref] of html.matchAll(/(?:href|src)="([^"<>]+)"/g)) {
       if (/^(?:[a-z]+:|\/\/|#)/i.test(ref)) continue;
       const clean = decodeURIComponent(ref.replaceAll('&amp;', '&').split(/[?#]/)[0]);
       if (!clean) continue;
-      const target = path.resolve(path.dirname(file), clean);
+      const target = path.resolve(ref === base ? path.dirname(file) : baseFolder, clean);
       assert(target === root || target.startsWith(root + path.sep), `Link escapes site: ${ref}`);
       assert(fs.existsSync(target), `Missing target in ${path.relative(root,file)}: ${ref}`);
       links++;
@@ -33,8 +35,11 @@ for (const lang of ['ru', 'en']) {
 }
 assert(!/"href"\s*:\s*"[^"\n]*\bcv[.-]/i.test(fs.readFileSync(path.join(modern, 'search.json'), 'utf8')), 'CV in search');
 const entry = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
-assert(entry.includes('themes-preview/modern/ru/'));
-assert(!entry.includes('journal'));
+assert(entry.includes('themes-preview/journal/index.html?lang=ru'));
+const primary = fs.readFileSync(path.join(root, 'themes-preview/journal/index.html'), 'utf8');
+assert(primary.includes('https://laboratory-317.github.io/wireless-communication-lab/themes-preview/journal/index.html?lang=ru'));
+assert(primary.includes('site-header') && primary.includes('home-page'));
+assert(!/http-equiv="refresh"|location\.(?:replace|assign)\(/i.test(primary), 'Primary URL must render without a redirect');
 console.log(`Checked ${pages} Modern HTML pages and ${links} local references; no CV or alternate designs.`);
 
 // Check the published assets, not just the renderer: stale SVGs must fail validation.

@@ -4,13 +4,16 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Лаборатория беспроводной связи</title>
-  <meta http-equiv="refresh" content="0; url=themes-preview/modern/ru/">
+  <meta http-equiv="refresh" content="0; url=themes-preview/journal/index.html?lang=ru">
 </head>
 <body>
-  <p><a href="themes-preview/modern/ru/">Перейти на сайт лаборатории</a></p>
+  <p><a href="themes-preview/journal/index.html?lang=ru">Перейти на сайт лаборатории</a></p>
   <script>
     const lang = new URLSearchParams(location.search).get('lang') === 'en' ? 'en' : 'ru';
-    location.replace(`themes-preview/modern/${lang}/${location.search}${location.hash}`);
+    const target = lang === 'en' ? 'themes-preview/modern/en/index.html' : 'themes-preview/journal/index.html';
+    const params = new URLSearchParams(location.search);
+    params.set('lang', lang);
+    location.replace(`${target}?${params}${location.hash}`);
   </script>
 </body>
 </html>

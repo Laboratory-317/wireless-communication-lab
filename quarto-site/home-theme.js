@@ -38,10 +38,18 @@
     if (header && skip) header.before(skip);
     if (content && footer) content.after(footer);
     const lang = document.documentElement.lang.startsWith('en') ? 'en' : 'ru';
+    const primaryHome = new URL('../../journal/index.html?lang=ru', document.baseURI).href;
+    if (lang === 'ru') {
+      document.querySelectorAll('a[href]').forEach(a => {
+        if (a.getAttribute('href').startsWith('#')) return;
+        const url = new URL(a.href, document.baseURI);
+        if (!url.hash && url.origin === location.origin && /\/modern\/ru\/(?:index\.html)?$/.test(url.pathname)) a.href = primaryHome;
+      });
+    }
     const section = page.startsWith('research') ? 'research' : page;
     document.querySelectorAll('.home-languages a').forEach(a => {
       const target = a.getAttribute('lang');
-      a.href = `../${target}/${page}.html${location.search}`;
+      a.href = target === 'ru' && page === 'index' ? primaryHome : `../${target}/${page}.html${location.search}`;
       if (target === lang) a.setAttribute('aria-current', 'page');
       else a.removeAttribute('aria-current');
     });
