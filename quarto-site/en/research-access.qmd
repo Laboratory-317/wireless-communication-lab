@@ -43,7 +43,7 @@ Our work examines user signal processing and separation, and how resource alloca
 
 Laboratory researcher Dmitriy Pokamestov presented “[BER Performance of SCMA with Large Codebooks](https://dccn.ru/papers/4198)” at DCCN 2026 in Moscow.
 
-Pokamestov compared codebooks of different dimensions for sparse code multiple access (SCMA). In simulations of the TDL-A multipath channel at high signal-to-noise ratios, the bit error rate with large codebooks was about one hundredth of the rate observed when small codebooks were reused independently.
+The talk compares codebooks of different dimensions for sparse code multiple access (SCMA). In simulations of the TDL-A multipath channel at high signal-to-noise ratios, the bit error rate with large codebooks was about one hundredth of the rate observed when small codebooks were reused independently.
 
 [DCCN 2026 conference website](https://dccn.ru/#about).
 
