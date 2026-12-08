@@ -116,6 +116,17 @@
 
 ::::
 
+## Test your knowledge {#student-quiz}
+
+<div class="student-quiz">
+<a class="student-quiz-qr" href="https://forms.gle/BAPnCJnRhFMNka717" target="_blank" rel="noopener" aria-label="Open the wireless communications quiz in Google Forms (in a new tab)"><img src="../assets/students/wireless-quiz-qr.svg" width="164" height="164" alt="QR code for the wireless communications quiz"></a>
+<div class="student-quiz-copy">
+<h3>What do you know about wireless communications?</h3>
+<p>Five questions about RIS, radio relay links, error-correcting codes, NOMA and MU-MIMO. Each correct answer earns one point. Your score and the correct answers are available after submission.</p>
+<p class="student-quiz-hint">Scan or tap the QR code to take the quiz in Russian. The form asks for your full name.</p>
+</div>
+</div>
+
 ## First step {#first-step}
 
 ::: {.student-contact}

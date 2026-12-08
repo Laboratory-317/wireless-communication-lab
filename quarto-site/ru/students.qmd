@@ -116,6 +116,17 @@
 
 ::::
 
+## Проверьте себя {#student-quiz}
+
+<div class="student-quiz">
+<a class="student-quiz-qr" href="https://forms.gle/BAPnCJnRhFMNka717" target="_blank" rel="noopener" aria-label="Открыть тест о беспроводной связи в Google Forms (в новой вкладке)"><img src="../assets/students/wireless-quiz-qr.svg" width="164" height="164" alt="QR-код теста о беспроводной связи"></a>
+<div class="student-quiz-copy">
+<h3>Что вы знаете о беспроводной связи?</h3>
+<p>Пять вопросов о RIS, радиорелейной связи, помехоустойчивых кодах, NOMA и MU-MIMO. За каждый правильный ответ — 1 балл. Результат и правильные ответы доступны после отправки.</p>
+<p class="student-quiz-hint">Отсканируйте QR-код или нажмите на него, чтобы пройти тест. В форме нужно указать ФИО.</p>
+</div>
+</div>
+
 ## Первый шаг {#first-step}
 
 ::: {.student-contact}
