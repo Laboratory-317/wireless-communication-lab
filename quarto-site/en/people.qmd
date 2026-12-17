@@ -23,21 +23,25 @@
 }
 ---
 
-:::::: {.team-grid}
+## Head of the Laboratory
+
+:::::: {.team-grid .team-lead}
 
 ::::: {.person-entry #pokamestov}
 
 :::: {.person-header}
 
-<img class="person-photo" src="../assets/people/pokamestov-dmitriy.jpg" alt="Dmitriy Pokamestov" loading="lazy">
+<img class="person-photo" src="../assets/people/pokamestov-dmitriy.jpg" alt="Dmitriy Pokamestov" loading="eager">
 
 ::: {.person-heading}
 
-## Dmitriy Pokamestov
+### Dmitriy Pokamestov
 
-<p class="person-role">Head of the Laboratory, Candidate of Technical Sciences, Associate Professor at the Department of Telecommunications and Basic Principles of Radio Engineering, TUSUR.</p>
+<p class="person-role">Candidate of Technical Sciences, Associate Professor at the Department of Telecommunications and Basic Principles of Radio Engineering, TUSUR.</p>
 
 :::
+
+<div class="person-actions"><a href="mailto:dmaltomsk@mail.ru">E-mail ↗</a><a href="https://scholar.google.com/citations?user=-_7z65YAAAAJ&amp;hl=ru">Google Scholar ↗</a><a href="https://orcid.org/0000-0002-9405-4573">ORCID ↗</a></div>
 
 ::::
 
@@ -46,8 +50,6 @@
 <div class="person-interests"><p class="person-label">Research interests</p><ul><li>Multiple access methods (NOMA, SCMA, RSMA)</li><li>Signal design and adaptation</li><li>Error correction coding (polar codes, LDPC)</li><li>Multiple antenna communication systems (MIMO)</li><li>Channel estimation and synchronization</li><li>Machine learning in telecommunications</li></ul></div>
 
 <a class="person-publications" href="publications.html?researcher=Pokamestov">Publications by this researcher →</a>
-
-<div class="person-actions"><a href="mailto:dmaltomsk@mail.ru">E-mail ↗</a><a href="https://scholar.google.com/citations?user=-_7z65YAAAAJ&amp;hl=ru">Google Scholar ↗</a><a href="https://orcid.org/0000-0002-9405-4573">ORCID ↗</a></div>
 
 <details class="person-identifiers"><summary>Research identifiers</summary>
 
@@ -62,6 +64,12 @@
 
 :::::
 
+::::::
+
+## Laboratory Staff
+
+:::::: {.team-grid}
+
 ::::: {.person-entry #kryukov}
 
 :::: {.person-header}
@@ -70,7 +78,7 @@
 
 ::: {.person-heading}
 
-## Yakov Kryukov
+### Yakov Kryukov
 
 <p class="person-role">Candidate of Technical Sciences, Associate Professor at the Department of Telecommunications and Basic Principles of Radio Engineering, TUSUR.</p>
 
@@ -107,7 +115,7 @@
 
 ::: {.person-heading}
 
-## Rudolf Litvinov
+### Rudolf Litvinov
 
 <p class="person-role">Candidate of Physical and Mathematical Sciences, Associate Professor at the Department of Telecommunications and Basic Principles of Radio Engineering, TUSUR.</p>
 
@@ -135,7 +143,7 @@
 
 ::: {.person-heading}
 
-## Viktor Stepnoy
+### Viktor Stepnoy
 
 <p class="person-role">Senior Lecturer at the Department of Telecommunications and Basic Principles of Radio Engineering, TUSUR.</p>
 
@@ -163,7 +171,7 @@
 
 ::: {.person-heading}
 
-## Artyom Shinkevich
+### Artyom Shinkevich
 
 <p class="person-role">Assistant at the Department of Telecommunications and Basic Principles of Radio Engineering, TUSUR.</p>
 
@@ -199,7 +207,7 @@
 
 ::: {.person-heading}
 
-## Georgy Shalin
+### Georgy Shalin
 
 <p class="person-role">Assistant at the Department of Telecommunications and Basic Principles of Radio Engineering, TUSUR.</p>
 
@@ -235,7 +243,7 @@
 
 ::: {.person-heading}
 
-## Sergey Eremeev
+### Sergey Eremeev
 
 <p class="person-role">Assistant at the Department of Telecommunications and Basic Principles of Radio Engineering, TUSUR.</p>
 
@@ -271,7 +279,7 @@
 
 ::: {.person-heading}
 
-## Dmitriy Ilinskiy
+### Dmitriy Ilinskiy
 
 <p class="person-role">Assistant at the Department of Telecommunications and Basic Principles of Radio Engineering, TUSUR.</p>
 
@@ -308,7 +316,7 @@
 
 ::: {.person-heading}
 
-## Evgeniy Dmitrievich Pogorelov
+### Evgeniy Dmitrievich Pogorelov
 
 :::
 

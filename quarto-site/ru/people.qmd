@@ -23,21 +23,25 @@
 }
 ---
 
-:::::: {.team-grid}
+## Заведующий лабораторией
+
+:::::: {.team-grid .team-lead}
 
 ::::: {.person-entry #pokamestov}
 
 :::: {.person-header}
 
-<img class="person-photo" src="../assets/people/pokamestov-dmitriy.jpg" alt="Дмитрий Покаместов" loading="lazy">
+<img class="person-photo" src="../assets/people/pokamestov-dmitriy.jpg" alt="Дмитрий Покаместов" loading="eager">
 
 ::: {.person-heading}
 
-## Покаместов Дмитрий Алексеевич
+### Покаместов Дмитрий Алексеевич
 
-<p class="person-role">Заведующий лабораторией, кандидат технических наук, доцент кафедры ТОР ТУСУР.</p>
+<p class="person-role">Кандидат технических наук, доцент кафедры ТОР ТУСУР.</p>
 
 :::
+
+<div class="person-actions"><a href="mailto:dmaltomsk@mail.ru">E-mail ↗</a><a href="https://scholar.google.com/citations?user=-_7z65YAAAAJ&amp;hl=ru">Google Scholar ↗</a><a href="https://orcid.org/0000-0002-9405-4573">ORCID ↗</a></div>
 
 ::::
 
@@ -46,8 +50,6 @@
 <div class="person-interests"><p class="person-label">Научные интересы</p><ul><li>Методы множественного доступа (NOMA, SCMA, RSMA)</li><li>Синтез и адаптация сигналов</li><li>Помехоустойчивое кодирование (полярные коды, LDPC)</li><li>Многоантенные системы связи (MIMO)</li><li>Оценка канала и синхронизация</li><li>Машинное обучение в телекоммуникациях</li></ul></div>
 
 <a class="person-publications" href="publications.html?researcher=%D0%9F%D0%BE%D0%BA%D0%B0%D0%BC%D0%B5%D1%81%D1%82%D0%BE%D0%B2">Публикации сотрудника →</a>
-
-<div class="person-actions"><a href="mailto:dmaltomsk@mail.ru">E-mail ↗</a><a href="https://scholar.google.com/citations?user=-_7z65YAAAAJ&amp;hl=ru">Google Scholar ↗</a><a href="https://orcid.org/0000-0002-9405-4573">ORCID ↗</a></div>
 
 <details class="person-identifiers"><summary>Научные идентификаторы</summary>
 
@@ -62,6 +64,12 @@
 
 :::::
 
+::::::
+
+## Сотрудники лаборатории
+
+:::::: {.team-grid}
+
 ::::: {.person-entry #kryukov}
 
 :::: {.person-header}
@@ -70,7 +78,7 @@
 
 ::: {.person-heading}
 
-## Крюков Яков Владимирович
+### Крюков Яков Владимирович
 
 <p class="person-role">Кандидат технических наук, доцент кафедры ТОР ТУСУР.</p>
 
@@ -107,7 +115,7 @@
 
 ::: {.person-heading}
 
-## Литвинов Рудольф Викторович
+### Литвинов Рудольф Викторович
 
 <p class="person-role">Кандидат физико-математических наук, доцент кафедры ТОР ТУСУР.</p>
 
@@ -135,7 +143,7 @@
 
 ::: {.person-heading}
 
-## Степной Виктор Серафимович
+### Степной Виктор Серафимович
 
 <p class="person-role">Старший преподаватель кафедры ТОР ТУСУР.</p>
 
@@ -163,7 +171,7 @@
 
 ::: {.person-heading}
 
-## Шинкевич Артём Сергеевич
+### Шинкевич Артём Сергеевич
 
 <p class="person-role">Ассистент кафедры ТОР ТУСУР.</p>
 
@@ -199,7 +207,7 @@
 
 ::: {.person-heading}
 
-## Шалин Георгий Николаевич
+### Шалин Георгий Николаевич
 
 <p class="person-role">Ассистент кафедры ТОР ТУСУР.</p>
 
@@ -235,7 +243,7 @@
 
 ::: {.person-heading}
 
-## Еремеев Сергей Александрович
+### Еремеев Сергей Александрович
 
 <p class="person-role">Ассистент кафедры ТОР ТУСУР.</p>
 
@@ -271,7 +279,7 @@
 
 ::: {.person-heading}
 
-## Ильинский Дмитрий Евгеньевич
+### Ильинский Дмитрий Евгеньевич
 
 <p class="person-role">Ассистент кафедры ТОР ТУСУР.</p>
 
@@ -308,7 +316,7 @@
 
 ::: {.person-heading}
 
-## Погорелов Евгений Дмитриевич
+### Погорелов Евгений Дмитриевич
 
 :::
 
