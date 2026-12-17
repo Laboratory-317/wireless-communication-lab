@@ -216,7 +216,6 @@ h3 { font-size:1.15rem; letter-spacing:-.018em; line-height:1.45; }
   border-bottom:1px solid var(--lab-line);
 }
 
-.team-grid.team-lead { grid-template-columns:minmax(0,1fr); }
 .team-lead .person-actions { grid-column:1 / -1; margin:0; }
 .team-lead .person-publications { margin:0; }
 .person-header > p { margin:0; }
