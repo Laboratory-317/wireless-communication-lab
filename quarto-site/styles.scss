@@ -219,18 +219,6 @@ h3 { font-size:1.15rem; letter-spacing:-.018em; line-height:1.45; }
 .team-grid.team-lead { grid-template-columns:minmax(0,1fr); }
 .team-lead .person-actions { grid-column:1 / -1; margin:0; }
 .team-lead .person-publications { margin:0; }
-@media(min-width:881px) {
-  .team-lead .person-entry {
-    display:grid;
-    grid-template-columns:repeat(2,minmax(0,1fr));
-  }
-  .team-lead .person-header {
-    align-content:center;
-    border-bottom:0;
-    border-right:1px solid var(--home-line);
-  }
-  .team-lead .person-info { align-self:center; }
-}
 .person-header > p { margin:0; }
 .person-photo { display:block; width:100%; aspect-ratio:145/178; border-radius:4px; object-fit:cover; object-position:center 20%; }
 .team-grid .person-heading h3 {
