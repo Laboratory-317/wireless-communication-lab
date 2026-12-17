@@ -9,7 +9,7 @@
 ![Dmitriy Pokamestov](assets/people/pokamestov-dmitriy.jpg)
 
 
-Candidate of Technical Sciences, Associate Professor at the Department of Telecommunications and Basic Principles of Radio Engineering, TUSUR.
+Head of the Laboratory, Candidate of Technical Sciences, Associate Professor at the Department of Telecommunications and Basic Principles of Radio Engineering, TUSUR.
 
 - Research areas: Multiple access methods (NOMA, SCMA, RSMA); Signal design and adaptation; Error correction coding (polar codes, LDPC); Multiple antenna communication systems (MIMO); Channel estimation and synchronization; Machine learning in telecommunications
 - E-mail: dmaltomsk@mail.ru
